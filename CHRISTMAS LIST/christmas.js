@@ -107,3 +107,61 @@ filterButtons.forEach(button => {
 // ========================================
 
 filterGifts("all");
+
+
+// ========================================
+// RANDOM CHRISTMAS LIGHTS
+// ========================================
+
+const christmasLights =
+    document.querySelectorAll(".christmas-lights span");
+
+const reducedMotion =
+    window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function flashLight(light) {
+
+    if (reducedMotion.matches) {
+        light.classList.remove("light-off");
+        return;
+    }
+
+    // Randomly turn the light on or off
+
+    light.classList.toggle(
+        "light-off",
+        Math.random() < 0.65
+    );
+
+    // Generate a random delay
+
+    const randomDelay =
+        Math.random() * 500 + 500;
+
+    // Repeat the process
+
+    setTimeout(() => {
+
+        flashLight(light);
+
+    }, randomDelay);
+
+}
+
+
+// ========================================
+// INITIALIZE CHRISTMAS LIGHTS
+// ========================================
+
+christmasLights.forEach(light => {
+
+    const initialDelay =
+        Math.random() * 1500;
+
+    setTimeout(() => {
+
+        flashLight(light);
+
+    }, initialDelay);
+
+});

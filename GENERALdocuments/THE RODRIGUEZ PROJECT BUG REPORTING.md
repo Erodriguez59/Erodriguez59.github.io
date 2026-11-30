@@ -46,6 +46,16 @@
 
 **Fix:** I added a simple password authentication, nothing too fancy, nothing to secure. Just to show it could be done. <br><br>
 
+### [OPEN] [P2] [JS] #003 Project Search by not functioning at all.
+**Cause:** [TBD]
+
+**Fix:** [TBD] <br><br>
+
+### [OPEN] [P2] [JS] #004 Create Project not functioning at all.
+**Cause:** [TBD]
+
+**Fix:** [TBD] <br><br>
+
  ## 📫THE STORAGE📫
  ### [FIXED] [P3] [STR] #001 Unorganized Github Repository
   **Cause:** Outdated version was messy since I was just throwing things in there as needed.

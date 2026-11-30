@@ -123,6 +123,11 @@ body {
    CHRISTMAS LIGHTS
 ======================================== */
 
+
+/* ========================================
+   CHRISTMAS LIGHTS
+======================================== */
+
 .christmas-lights {
     display: flex;
     justify-content: space-around;
@@ -132,40 +137,40 @@ body {
     padding-top: 5px;
 }
 
+    /* Default Christmas light */
+
     .christmas-lights span {
         display: block;
         width: 12px;
         height: 20px;
         border-radius: 50%;
         background-color: var(--gold);
-        box-shadow: 0 0 15px currentColor;
         color: var(--gold);
-        animation: christmas-glow 3s infinite alternate;
+        opacity: 1;
+        box-shadow: 0 0 20px currentColor;
+        transition: opacity 0.25s ease, box-shadow 0.25s ease;
     }
+
+        /* Red Christmas lights */
 
         .christmas-lights span:nth-child(3n + 1) {
             background-color: #e84b4b;
             color: #e84b4b;
-            animation-delay: 0.5s;
         }
+
+        /* Green Christmas lights */
 
         .christmas-lights span:nth-child(3n + 2) {
             background-color: #72d68c;
             color: #72d68c;
-            animation-delay: 1s;
         }
 
-@keyframes christmas-glow {
-    from {
-        opacity: 0.6;
-        box-shadow: 0 0 5px currentColor;
-    }
+        /* Dimmed Christmas lights */
 
-    to {
-        opacity: 1;
-        box-shadow: 0 0 20px currentColor;
-    }
-}
+        .christmas-lights span.light-off {
+            opacity: 0.2;
+            box-shadow: none;
+        }
 
 
 /* ========================================

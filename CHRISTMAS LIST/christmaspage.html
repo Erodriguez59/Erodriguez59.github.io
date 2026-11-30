@@ -1,0 +1,498 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CHRISTMAS LIST | THE RODRIGUEZ PROJECT</title>
+
+    <link rel="stylesheet" href="christmaspage.css">
+</head>
+
+<body>
+
+    <!-- RETURN TO LANDING PAGE -->
+
+    <section class="button-section">
+        <a href="../index.html" class="LANDING-BTN">
+            Back to Landing
+        </a>
+    </section>
+
+
+    <!-- CHRISTMAS PAGE HEADER -->
+
+    <header class="christmas-header">
+
+        <p class="project-title">
+            THE RODRIGUEZ PROJECT
+        </p>
+
+        <h1>Christmas Wishlist</h1>
+
+        <h2>2026</h2>
+
+        <p>
+            A collection of things I'd love for Christmas.
+        </p>
+
+    </header>
+
+
+    <!-- CHRISTMAS LIGHTS -->
+
+    <div class="christmas-lights" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <main>
+
+        <!-- CATEGORY FILTERING SECTION -->
+
+        <section class="gift-navigation"
+                 aria-label="Gift categories">
+
+            <button class="filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true">
+                All
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="clothing"
+                    aria-pressed="false">
+                Clothing
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="technology"
+                    aria-pressed="false">
+                Technology
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="collectibles"
+                    aria-pressed="false">
+                Collectibles
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="miscellaneous"
+                    aria-pressed="false">
+                Miscellaneous
+            </button>
+
+        </section>
+
+
+        <!-- PRODUCT COUNTER -->
+
+        <p id="gift-counter" aria-live="polite">
+            Gifts displayed
+        </p>
+
+
+        <!-- PRODUCT GALLERY -->
+
+        <section class="gift-gallery">
+
+
+            <!-- PRODUCT 1 -->
+
+            <article class="gift-card"
+                     data-category="clothing">
+
+                <img src="../GENERALimages/trexgymshirt.png"
+                     alt="Gym Print Shirt"
+                     class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Catgirl Riot
+                </p>
+
+                <h2>Trex Gym Print Shirt</h2>
+
+                <p class="gift-price">$32.00</p>
+
+                <div class="gift-details">
+                    <p>Size: Large</p>
+                    <p>Color: Black</p>
+                </div>
+
+                <a href="https://catgirlriot.com/products/im-a-t-rex-t-shirt"
+                   class="gift-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Product &#8599;
+
+                </a>
+
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+
+            <article class="gift-card"
+                     data-category="technology">
+
+                <img src="CHRISTMASimages/keyboard.jpg"
+                     alt="Mechanical keyboard"
+                     class="gift-image">
+
+                <p class="gift-store">Amazon</p>
+
+                <h2>Mechanical Keyboard</h2>
+
+                <p class="gift-price">$89.00</p>
+
+                <div class="gift-details">
+                    <p>Color: White</p>
+                    <p>Preferred: Wireless</p>
+                </div>
+
+                <a href="https://www.amazon.com/"
+                   class="gift-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Product &#8599;
+
+                </a>
+
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+
+            <article class="gift-card"
+                     data-category="technology">
+
+                <img src="CHRISTMASimages/headphones.jpg"
+                     alt="Wireless headphones"
+                     class="gift-image">
+
+                <p class="gift-store">Amazon</p>
+
+                <h2>Wireless Headphones</h2>
+
+                <p class="gift-price">$120.00</p>
+
+                <div class="gift-details">
+                    <p>Color: Black</p>
+                    <p>Preferred: Wireless</p>
+                </div>
+
+                <a href="https://www.amazon.com/"
+                   class="gift-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Product &#8599;
+
+                </a>
+
+            </article>
+
+            <!-- PRODUCT 4 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/nothinkingcapshirt.png"
+                    alt="No Thinking Cap Shirt"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Catgirl Riot
+                </p>
+
+                <h2>No Thinking Cap Shirt</h2>
+
+                <p class="gift-price">$38.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Any</p>
+                </div>
+
+                <a href="https://catgirlriot.com/products/no-thinking-cap-tall-t-shirt"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                        <!-- PRODUCT 5 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/npcshirt.png"
+                    alt="npc shirt"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Catgirl Riot
+                </p>
+
+                <h2>NPC Shirt</h2>
+
+                <p class="gift-price">$32.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Non-White</p>
+                </div>
+
+                <a href="https://catgirlriot.com/products/im-an-npc-t-shirt"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                    <!-- PRODUCT 6 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/adjustablejudgement.png"
+                    alt="Adjustable Judgement Longsleeve"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Shihiko
+                </p>
+
+                <h2>Adjustable Judgement Longsleeve</h2>
+
+                <p class="gift-price">$59.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Any</p>
+                </div>
+
+                <a href="https://shihiko.com/products/divine-judgement-longsleeve"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                                <!-- PRODUCT 7 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/divinevisions.png"
+                    alt="Divine Visions Hoodie"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Shihiko
+                </p>
+
+                <h2>Divine Visions Hoodie</h2>
+
+                <p class="gift-price">$76.00</p>
+
+                <div class="gift-details">
+                <p>Size: Xlarge</p>
+                <p>Color: Any</p>
+                </div>
+
+                <a href="https://shihiko.com/products/divine-visions-hoodie"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                                            <!-- PRODUCT 8 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/dinosaurshirt.png"
+                    alt="Dinosaur Longsleeve"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Umai Clothing
+                </p>
+
+                <h2>Dinosaur Longsleeve</h2>
+
+                <p class="gift-price">$45.50</p>
+
+                <div class="gift-details">
+                <p>Size: Xlarge</p>
+                <p>Color: Any</p>
+                </div>
+
+                <a href="https://umaiclothing.com/collections/little-monsters/products/capsule3"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                                                        <!-- PRODUCT 9 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/littlemonstersshirt.png"
+                    alt="Little Monsters Shirt"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Umai Clothing
+                </p>
+
+                <h2>Little Monsters Shirt</h2>
+
+                <p class="gift-price">$40.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Black</p>
+                </div>
+
+                <a href="https://umaiclothing.com/collections/little-monsters/products/capsule4"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                                         <!-- PRODUCT 10 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/noplanstodayshirt.png"
+                    alt="No Plans Shirt"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Umai Clothing
+                </p>
+
+                <h2>No Plans Shirt</h2>
+
+                <p class="gift-price">$40.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Natural</p>
+                </div>
+
+                <a href="https://umaiclothing.com/collections/best-sellers-30d/products/no-plans-today"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+                                                           <!-- PRODUCT 11 -->
+
+            <article class="gift-card"
+                    data-category="clothing">
+
+                <img src="../GENERALimages/sugarrushshirt.png"
+                    alt="Sugar Rush Shirt"
+                    class="gift-image">
+
+                <p class="gift-store">
+                    Clothing Store : Umai Clothing
+                </p>
+
+                <h2>Sugar Rush Shirt</h2>
+
+                <p class="gift-price">$40.00</p>
+
+                <div class="gift-details">
+                <p>Size: large</p>
+                <p>Color: Black</p>
+                </div>
+
+                <a href="https://umaiclothing.com/collections/best-sellers-30d/products/sugar-rush-t-shirt"
+                    class="gift-button"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        View Product &#8599;
+
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="christmas-footer">
+
+        <p>Merry Christmas!</p>
+
+        <p>THE RODRIGUEZ PROJECT | 2026</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="christmas.js"></script>
+
+</body>
+
+</html>

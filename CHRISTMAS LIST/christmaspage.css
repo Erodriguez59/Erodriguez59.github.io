@@ -1,0 +1,387 @@
+header {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    color: white;
+    background-color: #8a3f3f;
+    padding: 30px;
+    text-align: center;
+    color: white
+}
+
+/*Code for button to return to LANDING page*/
+.button-section {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px;
+}
+
+.LANDINGbutton-section {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px;
+}
+
+
+/* ========================================
+   CHRISTMAS COLOR PALETTE
+======================================== */
+
+:root {
+    --background: #101b17;
+    --dark-green: #142e24;
+    --christmas-green: #234d35;
+    --christmas-red: #9b3037;
+    --gold: #d4af37;
+    --cream: #fffaf0;
+    --white: #ffffff;
+    --muted: #bfcac2;
+}
+
+
+/* ========================================
+   GENERAL PAGE FORMATTING
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient( ellipse at top, #234d35 0%, #101b17 65% );
+    color: var(--cream);
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   RETURN TO LANDING PAGE BUTTON
+======================================== */
+
+.button-section {
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px;
+}
+
+.LANDING-BTN {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    background-color: var(--dark-green);
+    color: var(--cream);
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+    .LANDING-BTN:hover {
+        background-color: var(--christmas-red);
+    }
+
+
+/* ========================================
+   CHRISTMAS HEADER
+======================================== */
+
+.christmas-header {
+    text-align: center;
+    padding: 30px 20px 45px;
+}
+
+.project-title {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.christmas-header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 65px);
+    margin: 15px 0;
+    color: var(--cream);
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3), 0 0 25px rgba(212, 175, 55, 0.2);
+}
+
+.christmas-header h2 {
+    color: var(--gold);
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.christmas-header p {
+    color: var(--muted);
+}
+
+.christmas-header .project-title {
+    color: var(--gold);
+}
+
+
+/* ========================================
+   CHRISTMAS LIGHTS
+======================================== */
+
+.christmas-lights {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    border-top: 2px solid #55745e;
+    padding-top: 5px;
+}
+
+    .christmas-lights span {
+        display: block;
+        width: 12px;
+        height: 20px;
+        border-radius: 50%;
+        background-color: var(--gold);
+        box-shadow: 0 0 15px currentColor;
+        color: var(--gold);
+        animation: christmas-glow 3s infinite alternate;
+    }
+
+        .christmas-lights span:nth-child(3n + 1) {
+            background-color: #e84b4b;
+            color: #e84b4b;
+            animation-delay: 0.5s;
+        }
+
+        .christmas-lights span:nth-child(3n + 2) {
+            background-color: #72d68c;
+            color: #72d68c;
+            animation-delay: 1s;
+        }
+
+@keyframes christmas-glow {
+    from {
+        opacity: 0.6;
+        box-shadow: 0 0 5px currentColor;
+    }
+
+    to {
+        opacity: 1;
+        box-shadow: 0 0 20px currentColor;
+    }
+}
+
+
+/* ========================================
+   CATEGORY FILTERING BUTTONS
+======================================== */
+
+.gift-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px;
+}
+
+.filter-btn {
+    padding: 12px 22px;
+    background-color: var(--christmas-green);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+    .filter-btn:hover {
+        background-color: var(--christmas-red);
+        transform: translateY(-3px);
+    }
+
+    .filter-btn.active {
+        background-color: var(--christmas-red);
+        box-shadow: 0 0 12px rgba(212, 175, 55, 0.3);
+    }
+
+
+/* ========================================
+   PRODUCT COUNTER
+======================================== */
+
+#gift-counter {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    margin: 10px 0 25px;
+}
+
+
+/* ========================================
+   PRODUCT GALLERY
+======================================== */
+
+.gift-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: 25px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 30px 60px;
+}
+
+
+/* ========================================
+   INDIVIDUAL PRODUCT CARDS
+======================================== */
+
+.gift-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cream);
+    color: #222222;
+    border: 2px solid var(--gold);
+    border-radius: 15px;
+    padding: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .gift-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.25);
+    }
+
+
+    /* HIDE FILTERED PRODUCTS */
+
+    .gift-card.hidden {
+        display: none;
+    }
+
+
+/* ========================================
+   PRODUCT IMAGES
+======================================== */
+
+.gift-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background-color: #f0ede6;
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   PRODUCT INFORMATION
+======================================== */
+
+.gift-store {
+    color: #666666;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 15px 0 5px;
+}
+
+.gift-card h2 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.gift-price {
+    color: var(--christmas-green);
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.gift-details {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+    .gift-details p {
+        margin: 5px 0;
+    }
+
+
+/* ========================================
+   VIEW PRODUCT BUTTON
+======================================== */
+
+.gift-button {
+    display: block;
+    margin-top: auto;
+    padding: 12px;
+    background-color: var(--christmas-green);
+    color: var(--white);
+    border-radius: 7px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+    .gift-button:hover {
+        background-color: var(--christmas-red);
+    }
+
+
+/* ========================================
+   CHRISTMAS FOOTER
+======================================== */
+
+.christmas-footer {
+    text-align: center;
+    padding: 25px;
+    background-color: var(--dark-green);
+    border-top: 1px solid var(--gold);
+    color: var(--gold);
+}
+
+    .christmas-footer p:last-child {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 600px) {
+
+    .gift-gallery {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .gift-navigation {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .gift-image {
+        height: 200px;
+    }
+}
+
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
